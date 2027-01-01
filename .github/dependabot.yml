@@ -5,12 +5,20 @@ updates:
     target-branch: "master"
     schedule:
       interval: "monthly"
+    groups:
+      composer:
+        patterns:
+          - "*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
     target-branch: "master"
     schedule:
       interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
 
   - package-ecosystem: "npm"
     directory: "/"
@@ -20,9 +28,17 @@ updates:
       interval: "monthly"
     commit-message:
       prefix: "chore"
+    groups:
+      npm:
+        patterns:
+          - "*"
 
   - package-ecosystem: "docker"
     directory: "/"
     target-branch: "master"
     schedule:
       interval: "monthly"
+    groups:
+      docker:
+        patterns:
+          - "*"
