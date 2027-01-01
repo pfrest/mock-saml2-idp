@@ -8,7 +8,7 @@ updates:
     groups:
       composer:
         patterns:
-            - "*"
+          - "*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -18,7 +18,7 @@ updates:
     groups:
       github-actions:
         patterns:
-            - "*"
+          - "*"
 
   - package-ecosystem: "npm"
     directory: "/"
@@ -31,7 +31,7 @@ updates:
     groups:
       npm:
         patterns:
-            - "*"
+          - "*"
 
   - package-ecosystem: "docker"
     directory: "/"
@@ -41,4 +41,4 @@ updates:
     groups:
       docker:
         patterns:
-            - "*"
+          - "*"
